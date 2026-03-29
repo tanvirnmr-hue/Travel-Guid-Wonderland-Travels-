@@ -1,0 +1,315 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Wanderland Travel | Premium Experiences</title>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;0,900;1,400&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet"/>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="cursor" id="cursor"></div>
+    <div class="cursor-follower" id="cursorFollower"></div>
+
+    <nav id="navbar">
+        <div class="logo">Wander<span>land</span></div>
+        <ul class="nav-links">
+            <li><a href="#destinations">Destinations</a></li>
+            <li><a href="#experiences">Experiences</a></li>
+            <li><a href="#featured">Packages</a></li>
+            <li><a href="#testimonials">Stories</a></li>
+            <li><a href="#newsletter">Contact</a></li>
+        </ul>
+        <button class="nav-btn" onclick="showToast('Booking coming soon! ✈️')">Book Now</button>
+        <button class="hamburger" id="hamburger" aria-label="Menu">
+            <span></span><span></span><span></span>
+        </button>
+    </nav>
+
+    <section id="hero">
+        <div class="hero-bg"></div>
+        <div class="hero-overlay"></div>
+        <div class="shape shape-1"></div>
+        <div class="shape shape-2"></div>
+        <div class="shape shape-3"></div>
+
+        <div class="hero-content">
+            <p class="hero-eyebrow">✦ Your World Awaits ✦</p>
+            <h1 class="hero-title">
+                Where Every<br>Journey Becomes<br><em>Legendary</em>
+            </h1>
+            <p class="hero-subtitle">
+                Handcrafted travel experiences for the curious soul. From ancient temples to untamed wilderness — we craft journeys that stay with you forever.
+            </p>
+            <div class="hero-actions">
+                <a href="#destinations" class="btn-primary">Explore Destinations</a>
+                <a href="#featured" class="btn-ghost">View Packages →</a>
+            </div>
+        </div>
+
+        <div class="hero-stats">
+            <div class="stat">
+                <span class="stat-num" data-count="120">0</span>
+                <span class="stat-label">Destinations</span>
+            </div>
+            <div class="stat">
+                <span class="stat-num" data-count="8400">0</span>
+                <span class="stat-label">Happy Travelers</span>
+            </div>
+            <div class="stat">
+                <span class="stat-num" data-count="15">0</span>
+                <span class="stat-label">Years Experience</span>
+            </div>
+        </div>
+
+        <div class="scroll-hint">
+            <div class="scroll-line"></div>
+        </div>
+    </section>
+
+    <section id="destinations">
+        <div class="section-header reveal">
+            <p class="section-tag">Destinations</p>
+            <h2 class="section-title">Discover <em>Extraordinary</em> Places</h2>
+        </div>
+
+        <div class="dest-tabs reveal">
+            <button class="dest-tab active" onclick="filterDest('all', this)">All</button>
+            <button class="dest-tab" onclick="filterDest('asia', this)">Asia</button>
+            <button class="dest-tab" onclick="filterDest('europe', this)">Europe</button>
+            <button class="dest-tab" onclick="filterDest('americas', this)">Americas</button>
+            <button class="dest-tab" onclick="filterDest('africa', this)">Africa</button>
+        </div>
+
+        <div class="dest-grid reveal">
+            <div class="dest-card" data-region="asia">
+                <img class="dest-img" src="https://images.unsplash.com/photo-1528360983277-13d401cdc186?w=800&q=80" alt="Kyoto, Japan"/>
+                <div class="dest-info">
+                    <p class="dest-region">Asia</p>
+                    <h3 class="dest-name">Kyoto, Japan</h3>
+                    <p class="dest-desc">Ancient temples, bamboo forests, and cherry blossoms — Japan's spiritual heart awaits.</p>
+                    <span class="dest-tag">✦ Cultural Immersion</span>
+                </div>
+            </div>
+            <div class="dest-card" data-region="europe">
+                <img class="dest-img" src="https://images.unsplash.com/photo-1555993539-1732b0258235?w=600&q=80" alt="Santorini, Greece"/>
+                <div class="dest-info">
+                    <p class="dest-region">Europe</p>
+                    <h3 class="dest-name">Santorini</h3>
+                    <p class="dest-desc">Iconic clifftop views over the Aegean Sea.</p>
+                    <span class="dest-tag">✦ Romantic Escape</span>
+                </div>
+            </div>
+            <div class="dest-card" data-region="americas">
+                <img class="dest-img" src="https://images.unsplash.com/photo-1483729558449-99ef09a8c325?w=600&q=80" alt="Patagonia"/>
+                <div class="dest-info">
+                    <p class="dest-region">Americas</p>
+                    <h3 class="dest-name">Patagonia</h3>
+                    <p class="dest-desc">The end of the world — raw, wild, unforgettable.</p>
+                    <span class="dest-tag">✦ Adventure</span>
+                </div>
+            </div>
+            <div class="dest-card" data-region="africa">
+                <img class="dest-img" src="https://images.unsplash.com/photo-1516026672322-bc52d61a55d5?w=600&q=80" alt="Serengeti, Tanzania"/>
+                <div class="dest-info">
+                    <p class="dest-region">Africa</p>
+                    <h3 class="dest-name">Serengeti</h3>
+                    <p class="dest-desc">Witness the greatest wildlife show on Earth.</p>
+                    <span class="dest-tag">✦ Safari</span>
+                </div>
+            </div>
+            <div class="dest-card" data-region="asia">
+                <img class="dest-img" src="https://images.unsplash.com/photo-1509233725247-49e657c54213?w=600&q=80" alt="Bali, Indonesia"/>
+                <div class="dest-info">
+                    <p class="dest-region">Asia</p>
+                    <h3 class="dest-name">Bali</h3>
+                    <p class="dest-desc">Terraced rice fields, temples, and sacred rivers.</p>
+                    <span class="dest-tag">✦ Spiritual</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="experiences">
+        <div class="section-header reveal" style="max-width:1300px;margin:0 auto 0;">
+            <p class="section-tag">What We Offer</p>
+            <h2 class="section-title" style="color:var(--cream)">Curated <em>Experiences</em></h2>
+        </div>
+        <div class="exp-grid reveal" style="max-width:1300px;margin:4rem auto 0;">
+            <div class="exp-card">
+                <span class="exp-icon">🗺️</span>
+                <h3 class="exp-title">Bespoke Itineraries</h3>
+                <p class="exp-desc">No two travelers are alike. We design completely personalized journeys around your passions, pace, and budget.</p>
+                <a href="#" class="exp-link" onclick="showToast('Learn more coming soon!');return false;">Discover More →</a>
+            </div>
+            <div class="exp-card">
+                <span class="exp-icon">🏡</span>
+                <h3 class="exp-title">Boutique Stays</h3>
+                <p class="exp-desc">From cliffside villas to jungle treehouses — we partner with extraordinary, characterful properties worldwide.</p>
+                <a href="#" class="exp-link" onclick="showToast('Browse stays coming soon!');return false;">Discover More →</a>
+            </div>
+            <div class="exp-card">
+                <span class="exp-icon">🧭</span>
+                <h3 class="exp-title">Local Guides</h3>
+                <p class="exp-desc">Our handpicked local experts unlock hidden gems, authentic flavors, and stories no guidebook can tell.</p>
+                <a href="#" class="exp-link" onclick="showToast('Meet our guides soon!');return false;">Discover More →</a>
+            </div>
+            <div class="exp-card">
+                <span class="exp-icon">🌿</span>
+                <h3 class="exp-title">Eco-Conscious Travel</h3>
+                <p class="exp-desc">We carefully vet every partner for sustainability commitments. Travel beautifully — leave destinations better.</p>
+                <a href="#" class="exp-link" onclick="showToast('Our promise coming soon!');return false;">Discover More →</a>
+            </div>
+            <div class="exp-card">
+                <span class="exp-icon">🍽️</span>
+                <h3 class="exp-title">Culinary Journeys</h3>
+                <p class="exp-desc">Market visits, home-cooked feasts, Michelin-starred tastings — taste the world one meal at a time.</p>
+                <a href="#" class="exp-link" onclick="showToast('Food tours coming soon!');return false;">Discover More →</a>
+            </div>
+            <div class="exp-card">
+                <span class="exp-icon">📸</span>
+                <h3 class="exp-title">Photography Tours</h3>
+                <p class="exp-desc">Capture golden hour at sacred sites, street life in buzzing markets, and landscapes that stop time.</p>
+                <a href="#" class="exp-link" onclick="showToast('Photo tours coming soon!');return false;">Discover More →</a>
+            </div>
+        </div>
+    </section>
+
+    <section id="featured">
+        <div class="featured-inner reveal" style="margin:0 auto;">
+            <div class="featured-img-wrap">
+                <img class="featured-img" src="https://images.unsplash.com/photo-1540390769625-2fc3f8b1d50c?w=700&q=80" alt="Morocco journey"/>
+                <div class="featured-badge">
+                    <span class="featured-badge-num">12</span>
+                    <span class="featured-badge-txt">Days</span>
+                </div>
+                <div class="featured-accent"></div>
+            </div>
+            <div class="featured-content">
+                <p class="section-tag">Featured Package</p>
+                <h2 class="section-title">Imperial Morocco<br><em>& Desert Nights</em></h2>
+                <p style="color:var(--muted);font-size:0.9rem;line-height:1.7;margin-top:1rem;">
+                    Lose yourself in the labyrinthine medinas of Fès and Marrakech, ride camels at sunset into the Sahara, and sleep under a blanket of stars in a luxury desert camp.
+                </p>
+                <div class="featured-price">
+                    <span class="price-from">From</span>
+                    <span class="price-num">$2,890</span>
+                    <span class="price-per">/ person</span>
+                </div>
+                <ul class="featured-list">
+                    <li>12 days / 11 nights accommodation included</li>
+                    <li>Private driver & licensed expert guide</li>
+                    <li>4 cities: Casablanca, Fès, Marrakech, Merzouga</li>
+                    <li>Luxury desert camp with private tent</li>
+                    <li>Daily breakfast + 3 traditional dinners</li>
+                    <li>Airport transfers included</li>
+                </ul>
+                <button class="btn-primary" onclick="showToast('Morocco booking opens March 2026! 🐪')">Reserve Your Spot</button>
+            </div>
+        </div>
+    </section>
+
+    <section id="testimonials">
+        <div class="section-header reveal">
+            <p class="section-tag">Traveler Stories</p>
+            <h2 class="section-title">Words That <em>Wander</em> Back to Us</h2>
+        </div>
+        <div class="testi-grid reveal">
+            <div class="testi-card">
+                <p class="testi-stars">★★★★★</p>
+                <p class="testi-quote">"Wanderland didn't just plan a trip — they gave us a story we'll tell for the rest of our lives. Every detail was perfect, every surprise was magical."</p>
+                <div class="testi-author">
+                    <div class="testi-avatar">SR</div>
+                    <div>
+                        <p class="testi-name">Sofia & Rafael</p>
+                        <p class="testi-loc">Honeymoon in Bali</p>
+                    </div>
+                </div>
+            </div>
+            <div class="testi-card">
+                <p class="testi-stars">★★★★★</p>
+                <p class="testi-quote">"As a solo traveler, I was nervous. My Wanderland guide in Kyoto made me feel like a local within hours. I've already booked my second trip."</p>
+                <div class="testi-author">
+                    <div class="testi-avatar" style="background:var(--moss);">ML</div>
+                    <div>
+                        <p class="testi-name">Marcus L.</p>
+                        <p class="testi-loc">Solo trip, Japan</p>
+                    </div>
+                </div>
+            </div>
+            <div class="testi-card">
+                <p class="testi-stars">★★★★★</p>
+                <p class="testi-quote">"The Morocco package was breathtaking. Sleeping in the desert under millions of stars — no resort can replicate that. Worth every single penny."</p>
+                <div class="testi-author">
+                    <div class="testi-avatar" style="background:var(--gold);color:var(--deep);">AP</div>
+                    <div>
+                        <p class="testi-name">Amara P.</p>
+                        <p class="testi-loc">Family trip, Morocco</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="newsletter">
+        <h2 class="nl-title">Get Inspired</h2>
+        <p class="nl-sub">Join 12,000+ wanderers receiving hidden gems, travel tips, and exclusive early-bird deals.</p>
+        <div class="nl-form">
+            <input class="nl-input" id="nlEmail" type="email" placeholder="your@email.com"/>
+            <button class="nl-btn" onclick="subscribeNewsletter()">Subscribe</button>
+        </div>
+    </section>
+
+    <footer>
+        <div class="footer-grid">
+            <div class="footer-brand">
+                <div class="logo">Wander<span>land</span></div>
+                <p class="footer-tagline">Crafting extraordinary journeys since 2009. Your adventure starts with a single conversation.</p>
+                <div class="footer-socials">
+                    <a class="social-btn" href="#" onclick="showToast('Follow us on Instagram!');return false;">📸</a>
+                    <a class="social-btn" href="#" onclick="showToast('Follow us on Twitter!');return false;">🐦</a>
+                    <a class="social-btn" href="#" onclick="showToast('Like us on Facebook!');return false;">📘</a>
+                    <a class="social-btn" href="#" onclick="showToast('Watch on YouTube!');return false;">▶️</a>
+                </div>
+            </div>
+            <div class="footer-col">
+                <h4>Destinations</h4>
+                <ul>
+                    <li><a href="#">Asia Pacific</a></li>
+                    <li><a href="#">Europe</a></li>
+                    <li><a href="#">Americas</a></li>
+                    <li><a href="#">Africa</a></li>
+                    <li><a href="#">Middle East</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4>Experiences</h4>
+                <ul>
+                    <li><a href="#">Cultural Tours</a></li>
+                    <li><a href="#">Adventure</a></li>
+                    <li><a href="#">Wellness Retreats</a></li>
+                    <li><a href="#">Honeymoons</a></li>
+                    <li><a href="#">Family Travel</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4>Company</h4>
+                <ul>
+                    <li><a href="#">About Us</a></li>
+                    <li><a href="#">Our Guides</a></li>
+                    <li><a href="#">Sustainability</a></li>
+                    <li><a href="#">Press</a></li>
+                    <li><a href="#">Careers</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>© 2025 Wanderland Travel. All rights reserved.</p>
+            <p>Privacy Policy · Terms of Service · Cookie Settings</p>
+        </div>
+    </footer>
+
+    <div class="toast" id="toast"></div>
+
+    <script src="script.js"></script>
+</body>
+</html>
